@@ -1,0 +1,16 @@
+{
+  "name": "hackathon-2-phase-iii-main",
+  "version": "1.0.0",
+  "description": "A modern, secure full-stack todo application with JWT authentication, built with Next.js 16, FastAPI, and PostgreSQL.",
+  "repository": {
+    "type": "git",
+    "url": "ss"
+  },
+  "license": "ISC",
+  "author": "wwa",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
